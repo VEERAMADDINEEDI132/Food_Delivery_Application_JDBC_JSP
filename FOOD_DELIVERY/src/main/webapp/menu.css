@@ -1,0 +1,205 @@
+/* ====== GLOBAL ====== */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+
+    /* PINK + LIGHT BLUE + BLACK GRADIENT */
+    background: linear-gradient(
+        135deg,
+       
+        #000000
+    );
+    min-height: 100vh;
+}
+
+/* ====== NAVBAR (RED) ====== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 16px 40px;
+    background: linear-gradient(135deg, #ff0000, #b30000);
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.45);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* ====== LOGO ====== */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-size: 24px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.divider {
+    width: 2px;
+    height: 28px;
+    background-color: rgba(255,255,255,0.7);
+}
+
+/* ====== NAV LINKS ====== */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 20px;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.nav-links li a:hover {
+    background: rgba(255,255,255,0.25);
+    transform: translateY(-2px);
+}
+
+/* ====== GRID ====== */
+.grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 35px;
+}
+
+/* ====== CARD ====== */
+.menu-card {
+    width: 260px;
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 14px 35px rgba(0,0,0,0.3);
+    animation: fadeUp 0.8s ease forwards;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.menu-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 25px 55px rgba(0,0,0,0.5);
+}
+
+/* ====== IMAGE ====== */
+.menu-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.menu-card:hover img {
+    transform: scale(1.12);
+}
+
+/* ====== CONTENT ====== */
+.menu-content {
+    padding: 18px;
+    background: linear-gradient(to top, #ffffff, #f1f6ff);
+}
+
+.menu-content h3 {
+    margin: 0 0 8px;
+    font-size: 18px;
+}
+
+.menu-content p {
+    font-size: 14px;
+    color: #555;
+}
+
+/* ====== PRICE ====== */
+.price-rating {
+    display: flex;
+    justify-content: space-between;
+    margin: 12px 0;
+    font-weight: bold;
+}
+
+.rating {
+    color: #ff9800;
+}
+
+/* ====== ADD TO CART (CENTER + GOLD/SILVER) ====== */
+.cta {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 18px;
+}
+
+/* BUTTON */
+.cart-btn {
+    width: 88%;
+    padding: 13px 0;
+
+    border: none;
+    border-radius: 32px;
+
+    /* GOLD + SILVER GRADIENT */
+    background: linear-gradient(
+        135deg,
+        
+        
+        #b8860b    /* Dark Gold */
+    );
+
+    color: #000;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    box-shadow:
+        0 8px 18px rgba(212,175,55,0.45),
+        0 4px 10px rgba(255,255,255,0.35);
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* ICON */
+.cart-btn i {
+    font-size: 18px;
+    color: #000;
+    transition: transform 0.3s ease;
+}
+
+/* HOVER EFFECT */
+.cart-btn:hover {
+    transform: translateY(-4px) scale(1.06);
+    box-shadow:
+        0 14px 30px rgba(212,175,55,0.65),
+        0 6px 15px rgba(255,255,255,0.5);
+}
+
+.cart-btn:hover i {
+    transform: scale(1.25);
+}
+
+/* ====== ANIMATION ====== */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
